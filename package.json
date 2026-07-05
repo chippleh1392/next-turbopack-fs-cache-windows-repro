@@ -1,0 +1,12 @@
+{
+  "name": "next-turbopack-fs-cache-windows-repro",
+  "private": true,
+  "scripts": {
+    "dev": "next dev"
+  },
+  "dependencies": {
+    "next": "16.3.0-canary.78",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
